@@ -1,0 +1,1 @@
+// same script.js content as in fixed version
